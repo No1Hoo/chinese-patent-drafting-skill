@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+patent-rewrite-output/
+patent-doc-review/
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg

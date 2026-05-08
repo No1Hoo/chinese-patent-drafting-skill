@@ -1,0 +1,7 @@
+interface:
+  display_name: "中文专利撰写"
+  short_description: "重写中文发明专利、规避现有技术、检查工程可行性并生成附图"
+  default_prompt: "Use $chinese-patent-drafting to review my draft and prior art, rewrite a Chinese invention patent application, generate Chinese patent figures, and perform filing-readiness QA."
+
+policy:
+  allow_implicit_invocation: true
